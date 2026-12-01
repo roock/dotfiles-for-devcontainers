@@ -9,7 +9,7 @@ git clone https://github.com/zsh-users/zsh-autosuggestions "${HOME}/.oh-my-zsh/c
 
 
 # Create symlinks
-mkdir $HOME/.config
+mkdir -p $HOME/.config
 ln -nfs "$HOME/dotfiles/starship.toml" "$HOME/.config/starship.toml"
 ln -nfs "$HOME/dotfiles/.zshrc" "$HOME/.zshrc"
 ln -nfs "$HOME/dotfiles/.gitignore" "$HOME/.gitignore"
